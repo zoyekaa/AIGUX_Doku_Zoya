@@ -3,11 +3,11 @@
 > ** AIGUW – Dein Stil, dein Bildmodell (HSLU)**
 
 
-**Name:** Zoia Stronchynska 
-**Modul:** AIGUW · HSLU · HS26 
-**Modell-Typ:** LoRA auf FLUX1_Turbo und Zoya_Z_Image_Turbo
+**Name:** Zoia Stronchynska  
+**Modul:** AIGUW · HSLU · HS26  
+**Modell-Typ:** LoRA auf FLUX1_Turbo und Zoya_Z_Image_Turbo 
 
-!Titelbild: (outputs/Best/Pilatus_Image_to_Image_LORA/best_result)
+Titelbild: (outputs/Best/Pilatus_Image_to_Image_LORA/best_result.png)
 
 ---
 
