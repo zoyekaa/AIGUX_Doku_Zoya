@@ -91,11 +91,10 @@ Die genaue Beschreibung des Prinzips findest du in der Workflow-Datei. Der wicht
 
 Zusätzlich kann man mit den Steps experimentieren. Über die Anzahl der Steps lässt sich steuern, ob das Bild eher realistisch wirkt (näher an den Pilatus-Fotos) oder ob stärker der gezeichnete Stil übernommen wird.
 
-**Modell-Datei:** [[Link zum FLUX1_LoRA](https://huggingface.co/zoyeka/swiss-style-lora-flux/tree/main)]
+**Modell-Datei:** [[Link zum FLUX1_LoRA](https://huggingface.co/zoyeka/swiss-style-lora-flux/tree/main)]. 
 **Modell-Datei:** [[Link zum Z_Image_Turbo_LoRA](https://huggingface.co/zoyeka/swiss-style-lora-Z_Image_Turbo/tree/main)]
 
 
-> Die `.safetensors`-Datei gehört **nicht** ins Repo (GitHub blockt Dateien über 100 MB) – stattdessen hier verlinken.
 
 ---
 
@@ -103,17 +102,16 @@ Zusätzlich kann man mit den Steps experimentieren. Über die Anzahl der Steps l
 
 > 3–5 Punkte. Was würdest du beim nächsten Mal anders machen? Was hat dich überrascht?
 
-- [ ]
-- [ ]
-- [ ]
+- [ Modelltraining: Ich habe gelernt, wie man ein Modell auf einen bestimmten Stil trainiert, wie man einen passenden Datensatz zusammenstellt (einheitlicher Stil, nur geringfügige Abweichungen) und wie man im AI Toolkit den ersten Job startet.]
+- [Workflows: Ich habe verschiedene Arten von Workflows kennengelernt, weiss, wo man sie finden kann, und wie man sie an den eigenen Bedarf anpasst. ]
+- [Parameter: Ich habe mit verschiedenen Parametern im Workflow experimentiert, zum Beispiel mit der Anzahl der Steps und den LoRA-Stärken, um das gewünschte Ergebnis zu erreichen ]  
+- [Modelle kombinieren: Ich habe gelernt, mehrere Modelle (z. B. Stil-LoRA und Pilatus-LoRA) zu kombinieren, um genauere Ergebnisse zu erzielen. ]  
+- [ Eigener Stil und KI: Ich habe gelernt, den eigenen Stil so mit KI zu verbinden, dass das Ergebnis kein beliebiger „AI Slop“ ist, sondern eine sinnvolle Optimierung menschlicher Arbeit, bei der meine Auswahl, mein Datensatz und meine Entscheidungen den Ausschlag geben.]
 
 ---
 
 ## Rechte & Sichtbarkeit
 
-> Das Repo ist **öffentlich**. Privat nur in begründeten Ausnahmen – nach Absprache mit den Dozierenden; dann lädst du sie als Collaborators ein.
-> Begründete Ausnahmen sind z. B.: erkennbare Personen ohne Einverständnis zur Veröffentlichung, Material Dritter, Auftrags- oder NDA-Arbeiten.
-> Alternativ: Repo öffentlich lassen und nur einen unkritischen Auszug des Datasets zeigen.
 
-- Bildrechte am Dataset: [eigene Bilder / mit Einverständnis von … / …]
-- Sichtbarkeit des Repos: [öffentlich / privat, weil …]
+- Bildrechte am Dataset: öffentlich
+- Sichtbarkeit des Repos: öffentlich
