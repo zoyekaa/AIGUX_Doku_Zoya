@@ -1,4 +1,4 @@
-# Zeichnungstil
+# Zeichenstil
 
 > ** AIGUW – Dein Stil, dein Bildmodell (HSLU)**
 
@@ -7,25 +7,25 @@
 **Modul:** AIGUW · HSLU · HS26  
 **Modell-Typ:** LoRA auf FLUX1_Turbo und Zoya_Z_Image_Turbo 
 
-Titelbild: (outputs/Best/Pilatus_Image_to_Image_LORA/best_result.png)
+
+[![Titelbild](outputs/Best/Pilatus_Image_to_Image_LORA/Best_Result.png)](outputs/Best/Pilatus_Image_to_Image_LORA/Best_Result.png)
 
 ---
 
 ## 1. Idee & Kontext
 
-> 3–5 Sätze. Was soll dein Modell können? Für welches Medium bzw. welchen Kontext (Game, UX, Web, …)? Warum gerade dieser Stil / dieses Konzept?
+Die Idee dieses Projekts war es, ein KI-Modell darauf zu trainieren, in einem bestimmten künstlerischen Stil zu malen. Das Ziel war, dass das Modell diesen Stil nicht nur auf frei erfundene Motive anwendet, sondern auch konkrete, real existierende Orte in der Schweiz erkennbar darstellen kann, zum Beispiel den Pilatus in Luzern oder Grindelwald. Dazu kombiniere ich das trainierte Modell mit Referenzfotos, damit Komposition und Proportionen des echten Ortes erhalten bleiben und nur die Darstellung im erlernten Stil erfolgt. So entsteht eine Verbindung aus einem eigenen Malstil und realen Schweizer Landschaften.
 
-[Text]
 
 ---
 
 ## 2. Dataset
 
-> Was hast du gesammelt, woher stammt es, und wie hast du es aufbereitet?
+Dafür habe ich einen Datensatz mit Werken verschiedener Künstler zusammengestellt, die einen gemeinsamen Stil teilen.
 
 | | |
 |---|---|
-| Anzahl Bilder | [z. B. 32] |
+| Anzahl Bilder | 30 |
 | Quelle | [eigene Fotos / eigene Zeichnungen / …] |
 | Auflösung / Format | [z. B. 1024×1024, zugeschnitten] |
 | Trigger-Wort | [z. B. `mystyle`] |
