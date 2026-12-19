@@ -51,16 +51,11 @@ In style chupapimynyanya:A vibrant digital painting of a mountainous landscape f
 
 | Parameter | Wert |
 |---|---|
-| Basismodell | [ ] |
-| Tool | [z. B. AI-Toolkit, Kohya, …] |
-| Steps / Epochen | [ ] |
-| Learning Rate | [ ] |
-| Rank / Alpha | [ ] |
-| Trainingsdauer | [ ] |
+| Basismodell | Z_Image_Turbo und FLUX1 |
+| Tool | AI-Toolkit |
+| Steps / Epochen | 3000 |
+| Trainingsdauer |ca 40 min |
 
-**Verlauf:** Testbilder über die Epochen hinweg
-
-![Testbilder pro Epoche](training/epochen-vergleich.png)
 
 ---
 
