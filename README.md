@@ -7,7 +7,7 @@
 **Modul:** AIGUW · HSLU · HS26 
 **Modell-Typ:** LoRA auf FLUX1_Turbo und Zoya_Z_Image_Turbo
 
-!Titelbild: (outputs/titelbild.png)
+!Titelbild: (outputs/Best/Pilatus_Image_to_Image_LORA/best_result)
 
 ---
 
