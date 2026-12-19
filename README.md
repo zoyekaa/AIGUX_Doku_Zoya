@@ -99,7 +99,7 @@ Zusätzlich kann man mit den Steps experimentieren. Über die Anzahl der Steps l
 
 ## 6. Learnings
 
-> 3–5 Punkte. Was würdest du beim nächsten Mal anders machen? Was hat dich überrascht?
+
 
 -  Modelltraining: Ich habe gelernt, wie man ein Modell auf einen bestimmten Stil trainiert, wie man einen passenden Datensatz zusammenstellt (einheitlicher Stil, nur geringfügige Abweichungen) und wie man im AI Toolkit den ersten Job startet.
 - Workflows: Ich habe verschiedene Arten von Workflows kennengelernt, weiss, wo man sie finden kann, und wie man sie an den eigenen Bedarf anpasst. 
