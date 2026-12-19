@@ -64,16 +64,15 @@ In style chupapimynyanya:A vibrant digital painting of a mountainous landscape f
 > Der wichtigste Teil. Was hat nicht funktioniert, was hast du daraufhin geändert, und was hat es gebracht?
 
 ### Versuch 1
-- **Setup:** [ ]
-- **Beobachtung:** [ ]
-- **Änderung für den nächsten Versuch:** [ ]
+- **Setup:** Ich habe mein Modell auf Z-Image Turbo trainiert und damit anhand eines Referenzbildes eine Landschaft mit dem Pilatus generiert.
+- **Beobachtung:** Das Ergebnis war nicht präzise genug. Der Stil wurde zwar übernommen, aber der Pilatus war als konkreter Berg nicht genug für mich erkennbar.
+- **Änderung für den nächsten Versuch:** ch wollte ein bereits existierendes Modell nutzen, das speziell auf Fotos des Pilatus trainiert wurde, und es mit meinem Stil kombinieren.
 
 ### Versuch 2
-- **Setup:** [ ]
-- **Beobachtung:** [ ]
-- **Änderung für den nächsten Versuch:** [ ]
+- **Setup:** Das vorhandene Pilatus-Modell basiert auf FLUX.1 und lässt sich deshalb nicht mit meinem Z-Image-Turbo-Modell kombinieren. Darum habe ich mein Modell mit demselben Datensatz noch einmal auf FLUX.1 trainiert, sodass beide Modelle zusammen verwendet werden konnten.
+- **Beobachtung:** Das Ergebnis sah dem echten Pilatus deutlich ähnlicher, während der erlernte Zeichenstil erhalten blieb.
 
-[… weitere Versuche nach Bedarf]
+
 
 ---
 
@@ -81,16 +80,18 @@ In style chupapimynyanya:A vibrant digital painting of a mountainous landscape f
 
 **Ausgewählte Outputs:**
 
-![Resultat 1](outputs/resultat-1.png)
-![Resultat 2](outputs/resultat-2.png)
+![Resultat 1](outputs/Best/Pilatus_Image_to_Image_LORA/Resultat_1.png)
+![Resultat 2](outputs/Best/Pilatus_Image_to_image_2LORaS/Resultat_2.png)
 
-**ComfyUI-Workflow:** [`workflows/workflow.json`](workflows/workflow.json)
+**ComfyUI-Workflow:** [`workflows/Workflows/Image_to_Image_Pilatus_2_LORAs/Image_to_Image_Pilatus_2_LORAs.json`](workflows/Workflows/Image_to_Image_Pilatus_2_LORAs/Image_to_Image_Pilatus_2_LORAs.json)
 
-![Screenshot des Workflows](workflows/workflow.png)
+![Screenshot des Workflows](workflows/Workflows/Image_to_Image_Pilatus_2_LORAs/Image_to_Image_Pilatus_2_LORAs.png)
 
-[Kurz: Wie ist der Workflow aufgebaut? Welche Prompts, Gewichtung des LoRA, besondere Nodes?]
+Die genaue Beschreibung des Prinzips findest du in der Workflow-Datei. Der wichtigste Punkt ist: Beide Modelle (mein Stil-Modell und das Pilatus-Modell) müssen auf demselben Basismodell trainiert sein, in diesem Fall FLUX.1. Nur dann lassen sie sich kombinieren, weil sie auf dieselbe Architektur und dieselben Gewichte aufbauen.
 
-**Modell-Datei:** [Link zum LoRA, z. B. Hugging Face oder SWITCHdrive]
+Zusätzlich kann man mit den Steps experimentieren. Über die Anzahl der Steps lässt sich steuern, ob das Bild eher realistisch wirkt (näher an den Pilatus-Fotos) oder ob stärker der gezeichnete Stil übernommen wird.
+
+**Modell-Datei:** [[Link zum LoRA](https://huggingface.co/zoyeka/swiss-style-lora-flux/tree/main)]
 
 > Die `.safetensors`-Datei gehört **nicht** ins Repo (GitHub blockt Dateien über 100 MB) – stattdessen hier verlinken.
 
