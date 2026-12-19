@@ -1,14 +1,13 @@
-# [Projekttitel]
+# Zeichnungstil
 
-> **Vorlage AIGUW – Dein Stil, dein Bildmodell (HSLU)**
-> Ersetze alles in [eckigen Klammern] und lösche die Hinweise in den `>`-Blöcken vor der Abgabe.
-> Ziel: Jemand, der nicht im Kurs war, kann deinen Weg vom Dataset zum Bildmodell nachvollziehen – inklusive der Umwege.
+> ** AIGUW – Dein Stil, dein Bildmodell (HSLU)**
 
-**Name:** [Vorname Nachname]  
-**Modul:** AIGUW · HSLU · [Semester]  
-**Modell-Typ:** LoRA auf [Basismodell, z. B. SDXL / Flux / …]
 
-![Titelbild: dein bestes Resultat](outputs/titelbild.png)
+**Name:** Zoia Stronchynska 
+**Modul:** AIGUW · HSLU · HS26 
+**Modell-Typ:** LoRA auf FLUX1_Turbo und Zoya_Z_Image_Turbo
+
+!Titelbild: (outputs/titelbild.png)
 
 ---
 
