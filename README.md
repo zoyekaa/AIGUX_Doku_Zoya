@@ -101,11 +101,11 @@ Zusätzlich kann man mit den Steps experimentieren. Über die Anzahl der Steps l
 
 > 3–5 Punkte. Was würdest du beim nächsten Mal anders machen? Was hat dich überrascht?
 
-- [ Modelltraining: Ich habe gelernt, wie man ein Modell auf einen bestimmten Stil trainiert, wie man einen passenden Datensatz zusammenstellt (einheitlicher Stil, nur geringfügige Abweichungen) und wie man im AI Toolkit den ersten Job startet.]
-- [Workflows: Ich habe verschiedene Arten von Workflows kennengelernt, weiss, wo man sie finden kann, und wie man sie an den eigenen Bedarf anpasst. ]
-- [Parameter: Ich habe mit verschiedenen Parametern im Workflow experimentiert, zum Beispiel mit der Anzahl der Steps und den LoRA-Stärken, um das gewünschte Ergebnis zu erreichen ]  
-- [Modelle kombinieren: Ich habe gelernt, mehrere Modelle (z. B. Stil-LoRA und Pilatus-LoRA) zu kombinieren, um genauere Ergebnisse zu erzielen. ]  
-- [ Eigener Stil und KI: Ich habe gelernt, den eigenen Stil so mit KI zu verbinden, dass das Ergebnis kein beliebiger „AI Slop“ ist, sondern eine sinnvolle Optimierung menschlicher Arbeit, bei der meine Auswahl, mein Datensatz und meine Entscheidungen den Ausschlag geben.]
+-  Modelltraining: Ich habe gelernt, wie man ein Modell auf einen bestimmten Stil trainiert, wie man einen passenden Datensatz zusammenstellt (einheitlicher Stil, nur geringfügige Abweichungen) und wie man im AI Toolkit den ersten Job startet.
+- Workflows: Ich habe verschiedene Arten von Workflows kennengelernt, weiss, wo man sie finden kann, und wie man sie an den eigenen Bedarf anpasst. 
+- Parameter: Ich habe mit verschiedenen Parametern im Workflow experimentiert, zum Beispiel mit der Anzahl der Steps und den LoRA-Stärken, um das gewünschte Ergebnis zu erreichen   
+- Modelle kombinieren: Ich habe gelernt, mehrere Modelle (z. B. Stil-LoRA und Pilatus-LoRA) zu kombinieren, um genauere Ergebnisse zu erzielen.   
+-  Eigener Stil und KI: Ich habe gelernt, den eigenen Stil so mit KI zu verbinden, dass das Ergebnis kein beliebiger „AI Slop“ ist, sondern eine sinnvolle Optimierung menschlicher Arbeit, bei der meine Auswahl, mein Datensatz und meine Entscheidungen den Ausschlag geben.
 
 ---
 
