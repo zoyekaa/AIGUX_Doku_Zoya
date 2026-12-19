@@ -26,21 +26,22 @@ Dafür habe ich einen Datensatz mit Werken verschiedener Künstler zusammengeste
 | | |
 |---|---|
 | Anzahl Bilder | 30 |
-| Quelle | [eigene Fotos / eigene Zeichnungen / …] |
-| Auflösung / Format | [z. B. 1024×1024, zugeschnitten] |
-| Trigger-Wort | [z. B. `mystyle`] |
+| Quelle | verschiedener Künstler |
+| Trigger-Wort | chupapimynyanya |
 
 **Auszug aus dem Dataset:**
 
-![Dataset-Auszug](dataset/uebersicht.png)
+![Dataset-Auszug](dataset/Datasets/2d39c58622f083c32add4072f2cf5bfc.jpg)
 
-**Captioning:** [Wie hast du die Bilder beschrieben – manuell, automatisch, gemischt? Ein bis zwei Beispiel-Captions.]
+**Captioning:** Die Beschreibungen (Captions) zu jedem Bild habe ich automatisch im AI Toolkit erstellen lassen und anschliessend lediglich mein eigenes Triggerwort ergänzt.
 
 ```text
-[Beispiel-Caption]
+In style chupapimynyanya:A vibrant pastel drawing of three people lying on a blanket in a sunlit park near a body of water, surrounded by lush green trees and dappled sunlight casting long shadows across the grassy field, with a clear blue sky and distant horizon line visible beyond the foliage.
+
+In style chupapimynyanya:A vibrant digital painting of a mountainous landscape featuring towering peaks with warm orange, pink, and purple hues under a clear light blue sky. A winding golden path cuts through lush green meadows dotted with rocks and dense clusters of dark green trees framing the foreground. The mountains display sharp ridges and patches of snow near their summits, with layered rock faces showing deep blues and purples contrasting against the bright upper slopes. The scene is bathed in soft, natural light, emphasizing the vivid color palette and stylized brushstrokes typical of modern illustrative art.
 ```
 
-**Kuratierung:** [Was hast du aussortiert und warum? Was macht dein Dataset konsistent?]
+**Kuratierung:** Bei der Auswahl der Bilder habe ich besonders auf den Zeichenstil geachtet: Er sollte zwischen allen Bildern sehr ähnlich sein, und nur geringfügige Abweichungen habe ich zugelassen.
 
 ---
 
