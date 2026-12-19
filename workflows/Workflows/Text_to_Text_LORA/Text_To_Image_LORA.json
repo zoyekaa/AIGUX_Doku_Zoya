@@ -1,0 +1,711 @@
+{
+  "id": "32428f10-f77c-41fc-b98a-c18e497a8dd0",
+  "revision": 0,
+  "last_node_id": 136,
+  "last_link_id": 236,
+  "nodes": [
+    {
+      "id": 115,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -442.16369171387896,
+        1459.2441067841607
+      ],
+      "size": [
+        263.078125,
+        0
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 235
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            191
+          ]
+        }
+      ],
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.73",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "blurry ugly bad,"
+      ],
+      "widgets_values_named": {
+        "text": "blurry ugly bad,"
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 111,
+      "type": "ModelSamplingAuraFlow",
+      "pos": [
+        -400.54297762965683,
+        1642.9160167054833
+      ],
+      "size": [
+        283.46875,
+        0
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 7,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 223
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            165
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ModelSamplingAuraFlow",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.73",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        3,
+        "flow"
+      ],
+      "widgets_values_named": {
+        "shift": 3,
+        "sampling": "flow"
+      }
+    },
+    {
+      "id": 109,
+      "type": "VAEDecode",
+      "pos": [
+        194.18524241191096,
+        1506.6725771775884
+      ],
+      "size": [
+        225,
+        60
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 167
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 231
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            177
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.73",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.1",
+          "input_ue_unconnectable": {}
+        }
+      }
+    },
+    {
+      "id": 134,
+      "type": "CLIPLoader",
+      "pos": [
+        -904.8012657583762,
+        1351.194645781801
+      ],
+      "size": [
+        272.265625,
+        125
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            234,
+            235
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.73",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "qwen_3_4b.safetensors",
+        "lumina2",
+        "default"
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen_3_4b.safetensors",
+        "type": "lumina2",
+        "device": "default"
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 135,
+      "type": "UNETLoader",
+      "pos": [
+        -899.8851453896616,
+        1184.1502178997173
+      ],
+      "size": [
+        270,
+        96.65625
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            236
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UNETLoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.73",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "z_image_turbo_bf16.safetensors",
+        "default"
+      ],
+      "widgets_values_named": {
+        "unet_name": "z_image_turbo_bf16.safetensors",
+        "weight_dtype": "default"
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 132,
+      "type": "EmptySD3LatentImage",
+      "pos": [
+        -912.7282300706094,
+        1673.4894684974618
+      ],
+      "size": [
+        285.390625,
+        125
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            230
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "EmptySD3LatentImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.73",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        1040,
+        1296,
+        1
+      ],
+      "widgets_values_named": {
+        "width": 1040,
+        "height": 1296,
+        "batch_size": 1
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 133,
+      "type": "VAELoader",
+      "pos": [
+        -911.6339657294632,
+        1540.2256407831417
+      ],
+      "size": [
+        280.234375,
+        68.328125
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            231
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.73",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "z-ae.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "z-ae.safetensors"
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 127,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        -563.2228025124197,
+        1184.376953314873
+      ],
+      "size": [
+        429.421875,
+        96.65625
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 236
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            223
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.76",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.5.2"
+        }
+      },
+      "widgets_values": [
+        "Zoya_FLUX1_Turbo_chupapimynyanya_LORA/Zoya_FLUX1_Turbo_chupapimynyanya_LORA.safetensors",
+        1.45
+      ],
+      "widgets_values_named": {
+        "lora_name": "Zoya_FLUX1_Turbo_chupapimynyanya_LORA/Zoya_FLUX1_Turbo_chupapimynyanya_LORA.safetensors",
+        "strength_model": 1.45
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 92,
+      "type": "SaveImage",
+      "pos": [
+        -88.59929320930739,
+        1192.3388219519215
+      ],
+      "size": [
+        670.078125,
+        607.3125
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 177
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.73",
+        "Node name for S&R": "SaveImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "Image_Z-IMAGE-TURBO-LORA_text-2-image/flux_baumgartner_lea"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "Image_Z-IMAGE-TURBO-LORA_text-2-image/flux_baumgartner_lea"
+      }
+    },
+    {
+      "id": 108,
+      "type": "KSampler",
+      "pos": [
+        -559.0541518108706,
+        1536.9803488687035
+      ],
+      "size": [
+        419.375,
+        773.671875
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 165
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 190
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 191
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 230
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            167
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.73",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        1006252705367110,
+        "randomize",
+        30,
+        1,
+        "euler",
+        "simple",
+        1
+      ],
+      "widgets_values_named": {
+        "seed": 1006252705367110,
+        "control_after_generate": "randomize",
+        "steps": 30,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1
+      },
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 114,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -560.0160188257184,
+        1348.5460676575474
+      ],
+      "size": [
+        421.546875,
+        132.6875
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 234
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            190
+          ]
+        }
+      ],
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.73",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "mlting\n\nIn style chupapimynyanya: fashion colourful  illustration sheet showing four ways to wear a square knitted striped kerchief: folded into a triangle and tied over the hair, wrapped around the neck, worn over the shoulders, tied to the handle of a handbag, the same kerchief in every view, visible knit texture, plain light background, evenly spaced"
+      ],
+      "widgets_values_named": {
+        "text": "mlting\n\nIn style chupapimynyanya: fashion colourful  illustration sheet showing four ways to wear a square knitted striped kerchief: folded into a triangle and tied over the hair, wrapped around the neck, worn over the shoulders, tied to the handle of a handbag, the same kerchief in every view, visible knit texture, plain light background, evenly spaced"
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    }
+  ],
+  "links": [
+    [
+      165,
+      111,
+      0,
+      108,
+      0,
+      "MODEL"
+    ],
+    [
+      167,
+      108,
+      0,
+      109,
+      0,
+      "LATENT"
+    ],
+    [
+      177,
+      109,
+      0,
+      92,
+      0,
+      "IMAGE"
+    ],
+    [
+      190,
+      114,
+      0,
+      108,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      191,
+      115,
+      0,
+      108,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      223,
+      127,
+      0,
+      111,
+      0,
+      "MODEL"
+    ],
+    [
+      230,
+      132,
+      0,
+      108,
+      3,
+      "LATENT"
+    ],
+    [
+      231,
+      133,
+      0,
+      109,
+      1,
+      "VAE"
+    ],
+    [
+      234,
+      134,
+      0,
+      114,
+      0,
+      "CLIP"
+    ],
+    [
+      235,
+      134,
+      0,
+      115,
+      0,
+      "CLIP"
+    ],
+    [
+      236,
+      135,
+      0,
+      127,
+      0,
+      "MODEL"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 6,
+      "title": "GROTESK IMAGE GENERATOR",
+      "bounding": [
+        -988.2509872913162,
+        1090.010197246133,
+        1540.1107166685983,
+        777.1411952016524
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.5424980502184519,
+      "offset": [
+        1556.2617762965958,
+        -959.8649672906863
+      ]
+    },
+    "frontendVersion": "1.52.7",
+    "workflowRendererVersion": "LG",
+    "ue_links": [],
+    "links_added_by_ue": [],
+    "VHS_latentpreview": true,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}
