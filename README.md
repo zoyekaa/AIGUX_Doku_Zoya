@@ -91,7 +91,9 @@ Die genaue Beschreibung des Prinzips findest du in der Workflow-Datei. Der wicht
 
 Zusätzlich kann man mit den Steps experimentieren. Über die Anzahl der Steps lässt sich steuern, ob das Bild eher realistisch wirkt (näher an den Pilatus-Fotos) oder ob stärker der gezeichnete Stil übernommen wird.
 
-**Modell-Datei:** [[Link zum LoRA](https://huggingface.co/zoyeka/swiss-style-lora-flux/tree/main)]
+**Modell-Datei:** [[Link zum FLUX1_LoRA](https://huggingface.co/zoyeka/swiss-style-lora-flux/tree/main)]
+**Modell-Datei:** [[Link zum Z_Image_Turbo_LoRA](https://huggingface.co/zoyeka/swiss-style-lora-Z_Image_Turbo/tree/main)]
+
 
 > Die `.safetensors`-Datei gehört **nicht** ins Repo (GitHub blockt Dateien über 100 MB) – stattdessen hier verlinken.
 
