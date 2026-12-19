@@ -47,7 +47,6 @@ In style chupapimynyanya:A vibrant digital painting of a mountainous landscape f
 
 ## 3. Training
 
-> Die wichtigsten Einstellungen – kein vollständiger Config-Dump nötig. Die Config-Datei kannst du unter `training/` ablegen.
 
 | Parameter | Wert |
 |---|---|
